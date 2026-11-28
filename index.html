@@ -40,14 +40,14 @@
           <div class="card-kicker"><span>VST3</span><span>Windows and Mac</span></div>
           <div class="card-body">
             <h3>SuperRack Performer</h3>
-            <p class="summary">SuperRack loads VST3 plugins in a mono or stereo rack. It does not load Audio Units or the standalone apps. On this Windows PC the VST3s are in C:\Users\arron\AppData\Local\Programs\Common\VST3. In SuperRack open the VST3 menu, choose Set Plugins Folder, then Custom Folder, select that folder, and choose Scan Plugins. On a Mac, unzip the VST3 download into ~/Library/Audio/Plug-Ins/VST3 and set that folder the same way. SuperRack has not scanned these plugins.</p>
+            <p class="summary">Each download contains a PC installer and a Mac installer. On Windows, open the PC installer. It puts the VST3 where SuperRack can scan it. Then open SuperRack, choose the VST3 menu, and choose Scan Plugins. SuperRack has not scanned these plugins.</p>
           </div>
         </article>
         <article>
           <div class="card-kicker"><span>Audio Unit</span><span>Apple silicon</span></div>
           <div class="card-body">
             <h3>Logic</h3>
-            <p class="summary">Logic loads Audio Units. Unzip the Audio Unit download into ~/Library/Audio/Plug-Ins/Components, then in Terminal run xattr -dr com.apple.quarantine on that folder. In Logic, open Settings, Plug-in Manager, and choose Reset and Rescan Audio Units. The files are ad-hoc signed. Logic has not opened them, and auval has not been run. An Intel Mac cannot load them.</p>
+            <p class="summary">On the Mac, open the MAC installer from the same download. It installs the Audio Unit for Logic and the VST3 for SuperRack. Then rescan Audio Units in Logic’s Plug-in Manager. The files are ad-hoc signed. Logic has not opened them, and auval has not been run. An Intel Mac cannot load them.</p>
           </div>
         </article>
       </div>

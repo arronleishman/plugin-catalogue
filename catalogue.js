@@ -62,6 +62,10 @@ function downloadLink(file, label, primary) {
 }
 
 function renderPacks() {
+  if (manifest.files["all-installers.zip"]) {
+    packs.innerHTML = downloadLink("all-installers.zip", "Download every plugin", true);
+    return;
+  }
   const files = platform === "windows"
     ? [
         ["all-windows-apps.zip", "Download Windows apps", true],
@@ -86,11 +90,13 @@ function renderMarks() {
 
 function renderList() {
   list.innerHTML = catalogue.map((plugin, index) => {
+    const installer = `${plugin.slug}-installers.zip`;
     let actions = `<span class="quiet">Not built</span>`;
-    if (platform === "windows" && plugin.built) {
+    if (plugin.built && manifest.files[installer]) {
+      actions = downloadLink(installer, "Download", true);
+    } else if (platform === "windows" && plugin.built) {
       actions = `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app", false)}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3", false)}`;
-    }
-    if (platform !== "windows" && plugin.built && manifest.files[`${plugin.slug}-macos-app.zip`]) {
+    } else if (platform !== "windows" && plugin.built && manifest.files[`${plugin.slug}-macos-app.zip`]) {
       actions = `${downloadLink(`${plugin.slug}-macos-app.zip`, "Mac app", false)}${downloadLink(`${plugin.slug}-macos-vst3.zip`, "VST3", false)}${downloadLink(`${plugin.slug}-macos-au.zip`, "Audio Unit", false)}`;
     }
     return `<article id="${plugin.slug}">
