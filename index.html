@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plugins — Arron Leishman</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">Arron Leishman</div>
+      <div class="mark">Private plugin suite</div>
+    </header>
+    <section class="hero">
+      <h1>Nineteen plugins.<br><em>One catalogue.</em></h1>
+      <p class="lede">Open a Windows app. It starts with a test tone until you open a song. After that, each window starts on the same song. Use Open, or drop a wav, aiff, or flac. Pause and Restart are on the row above the file name. Each plugin also has a VST3. Resonance and Isolation are listed because they are part of the suite, and they are not built.</p>
+      <div class="banner">
+        <strong>Finished Mac apps are not here.</strong>
+        The Windows downloads will not run on a MacBook. Choose macOS and download the build kit. Unzip it on the Mac, open Terminal in that folder, and run <span class="code">bash scripts/build-mac.sh</span>. The Mac compiles the apps. This PC has not run that script.
+      </div>
+    </section>
+    <div class="toolbar">
+      <button id="show-windows" type="button" aria-pressed="true">Windows</button>
+      <button id="show-mac" type="button" aria-pressed="false">macOS</button>
+    </div>
+    <p id="mac-note" class="banner hidden">The build kit is source, not an app. The script needs Xcode and CMake, downloads the pinned JUCE and Catch2 tags, then builds VST3, Audio Unit, and standalone apps. It installs them into your user plugin folders. It has not been run, and auval has not been run.</p>
+    <div class="packs" id="packs"></div>
+    <div class="grid" id="list"></div>
+    <footer>
+      <p>pluginval v1.0.4 strictness 5 passed on the Windows VST3s. Nobody has listened yet. This page is public. The Mac download is a source kit, not a finished Mac app.</p>
+    </footer>
+  </div>
+  <script src="catalogue.js"></script>
+</body>
+</html>

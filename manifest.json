@@ -1,0 +1,128 @@
+{
+  "built": "2026-11-28",
+  "files": {
+    "gate-windows-app.zip": {
+      "bytes": 3322498
+    },
+    "fast-compressor-windows-app.zip": {
+      "bytes": 3322992
+    },
+    "bass-strip-windows-app.zip": {
+      "bytes": 3324157
+    },
+    "equaliser-windows-vst3.zip": {
+      "bytes": 3205533
+    },
+    "bus-compressor-windows-app.zip": {
+      "bytes": 3322982
+    },
+    "drum-strip-windows-vst3.zip": {
+      "bytes": 3205523
+    },
+    "transient-windows-app.zip": {
+      "bytes": 3322540
+    },
+    "bus-compressor-windows-vst3.zip": {
+      "bytes": 3204301
+    },
+    "limiter-windows-vst3.zip": {
+      "bytes": 3203669
+    },
+    "bass-strip-windows-vst3.zip": {
+      "bytes": 3205519
+    },
+    "smooth-compressor-windows-app.zip": {
+      "bytes": 3322939
+    },
+    "colour-windows-vst3.zip": {
+      "bytes": 3203777
+    },
+    "utility-windows-app.zip": {
+      "bytes": 3318406
+    },
+    "clip-windows-vst3.zip": {
+      "bytes": 3203780
+    },
+    "vocal-strip-windows-app.zip": {
+      "bytes": 3324163
+    },
+    "fast-compressor-windows-vst3.zip": {
+      "bytes": 3204312
+    },
+    "space-windows-app.zip": {
+      "bytes": 3323728
+    },
+    "dynamic-eq-windows-vst3.zip": {
+      "bytes": 3205117
+    },
+    "transient-windows-vst3.zip": {
+      "bytes": 3203815
+    },
+    "vocal-strip-windows-vst3.zip": {
+      "bytes": 3205529
+    },
+    "utility-windows-vst3.zip": {
+      "bytes": 3200321
+    },
+    "all-windows-vst3.zip": {
+      "bytes": 60882934
+    },
+    "space-windows-vst3.zip": {
+      "bytes": 3205119
+    },
+    "echo-windows-vst3.zip": {
+      "bytes": 3204691
+    },
+    "equaliser-windows-app.zip": {
+      "bytes": 3324102
+    },
+    "smooth-compressor-windows-vst3.zip": {
+      "bytes": 3204352
+    },
+    "all-windows-apps.zip": {
+      "bytes": 63137335
+    },
+    "doubler-windows-app.zip": {
+      "bytes": 3323258
+    },
+    "clip-windows-app.zip": {
+      "bytes": 3322425
+    },
+    "modulation-windows-vst3.zip": {
+      "bytes": 3205252
+    },
+    "modulation-windows-app.zip": {
+      "bytes": 3323861
+    },
+    "dynamic-eq-windows-app.zip": {
+      "bytes": 3323611
+    },
+    "gate-windows-vst3.zip": {
+      "bytes": 3203924
+    },
+    "echo-windows-app.zip": {
+      "bytes": 3323315
+    },
+    "limiter-windows-app.zip": {
+      "bytes": 3322360
+    },
+    "de-esser-windows-app.zip": {
+      "bytes": 3323400
+    },
+    "colour-windows-app.zip": {
+      "bytes": 3322458
+    },
+    "doubler-windows-vst3.zip": {
+      "bytes": 3204612
+    },
+    "de-esser-windows-vst3.zip": {
+      "bytes": 3204754
+    },
+    "drum-strip-windows-app.zip": {
+      "bytes": 3324164
+    },
+    "mac-build-kit.zip": {
+      "bytes": 154712
+    }
+  }
+}
