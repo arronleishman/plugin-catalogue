@@ -28,7 +28,12 @@ function downloadLink(file, label) {
 
 function renderPacks() {
   if (platform !== "windows") {
-    packs.innerHTML = downloadLink("mac-build-kit.zip", "Download the Mac build kit");
+    packs.innerHTML = [
+      downloadLink("all-macos-apps.zip", "Download every Mac app"),
+      downloadLink("all-macos-vst3.zip", "Download every Mac VST3"),
+      downloadLink("all-macos-au.zip", "Download every Mac Audio Unit"),
+      downloadLink("mac-build-kit.zip", "Download the Mac build kit")
+    ].join("");
     return;
   }
   packs.innerHTML = [
@@ -39,15 +44,16 @@ function renderPacks() {
 
 function renderList() {
   list.innerHTML = catalogue.map((plugin) => {
-    const ready = plugin.built && platform === "windows";
-    const badges = platform === "windows"
-      ? (plugin.built
-        ? `<span class="badge ready">Windows app</span><span class="badge ready">Windows VST3</span>`
-        : `<span class="badge missing">Not built</span>`)
-      : `<span class="badge missing">macOS not built</span>`;
-    const actions = ready
-      ? `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app")}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3")}`
-      : "";
+    let badges = `<span class="badge missing">Not built</span>`;
+    let actions = "";
+    if (platform === "windows" && plugin.built) {
+      badges = `<span class="badge ready">Windows app</span><span class="badge ready">Windows VST3</span>`;
+      actions = `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app")}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3")}`;
+    }
+    if (platform !== "windows" && plugin.built && manifest.files[`${plugin.slug}-macos-app.zip`]) {
+      badges = `<span class="badge ready">Mac app</span><span class="badge ready">Mac VST3</span><span class="badge ready">Audio Unit</span>`;
+      actions = `${downloadLink(`${plugin.slug}-macos-app.zip`, "Mac app")}${downloadLink(`${plugin.slug}-macos-vst3.zip`, "VST3")}${downloadLink(`${plugin.slug}-macos-au.zip`, "Audio Unit")}`;
+    }
     return `<article>
       <div class="index">${plugin.id}</div>
       <h2>${plugin.name}</h2>
