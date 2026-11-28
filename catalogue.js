@@ -1,10 +1,35 @@
 const list = document.querySelector("#list");
 const packs = document.querySelector("#packs");
+const marks = document.querySelector("#marks");
 const windowsButton = document.querySelector("#show-windows");
 const macButton = document.querySelector("#show-mac");
 let platform = "windows";
 let catalogue = [];
 let manifest = { files: {} };
+
+const kinds = {
+  utility: "Trim",
+  clip: "Clip",
+  equaliser: "EQ",
+  gate: "Gate",
+  "fast-compressor": "Dynamics",
+  "smooth-compressor": "Dynamics",
+  "bus-compressor": "Dynamics",
+  colour: "Colour",
+  transient: "Transient",
+  "de-esser": "De-ess",
+  "dynamic-eq": "Dynamic EQ",
+  limiter: "Limiter",
+  echo: "Delay",
+  modulation: "Modulation",
+  doubler: "Width",
+  space: "Space",
+  resonance: "Later",
+  "drum-strip": "Drums",
+  "vocal-strip": "Vocal",
+  "bass-strip": "Bass",
+  isolation: "Later"
+};
 
 function megabytes(bytes) {
   if (!bytes) return "";
@@ -18,48 +43,64 @@ function downloadHref(file) {
   return onGitHub ? releaseBase + file : "downloads/" + file;
 }
 
-function downloadLink(file, label) {
+function initials(name) {
+  return name.split(/\s+/).map((word) => word[0]).join("").slice(0, 2).toUpperCase();
+}
+
+function tileColor(index) {
+  return `hsl(${(index * 47) % 360} 42% 46%)`;
+}
+
+function downloadLink(file, label, primary) {
   const info = manifest.files[file];
+  const size = primary ? "" : " small";
   if (!info) {
-    return `<span class="button" aria-disabled="true">${label} not packaged</span>`;
+    return `<span class="button${size}" aria-disabled="true">${label} not packaged</span>`;
   }
-  return `<a class="button primary" href="${downloadHref(file)}" download>${label}${megabytes(info.bytes)}</a>`;
+  const tone = primary ? " primary" : "";
+  return `<a class="button${tone}${size}" href="${downloadHref(file)}" download>${label}${megabytes(info.bytes)}</a>`;
 }
 
 function renderPacks() {
-  if (platform !== "windows") {
-    packs.innerHTML = [
-      downloadLink("all-macos-apps.zip", "Download every Mac app"),
-      downloadLink("all-macos-vst3.zip", "Download every Mac VST3"),
-      downloadLink("all-macos-au.zip", "Download every Mac Audio Unit"),
-      downloadLink("mac-build-kit.zip", "Download the Mac build kit")
-    ].join("");
-    return;
-  }
-  packs.innerHTML = [
-    downloadLink("all-windows-apps.zip", "Download every Windows app"),
-    downloadLink("all-windows-vst3.zip", "Download every Windows VST3")
-  ].join("");
+  const files = platform === "windows"
+    ? [
+        ["all-windows-apps.zip", "Download Windows apps", true],
+        ["all-windows-vst3.zip", "Windows VST3", false]
+      ]
+    : [
+        ["all-macos-apps.zip", "Download Mac apps", true],
+        ["all-macos-vst3.zip", "Mac VST3", false],
+        ["all-macos-au.zip", "Audio Units", false],
+        ["mac-build-kit.zip", "Build kit", false]
+      ];
+  packs.innerHTML = files.map(([file, label, primary]) => downloadLink(file, label, primary)).join("");
+}
+
+function renderMarks() {
+  marks.innerHTML = catalogue.map((plugin, index) => `
+    <a class="mark" href="#${plugin.slug}">
+      <span class="tile" style="--tile:${tileColor(index)}">${initials(plugin.name)}</span>
+      <span class="mark-name">${plugin.name}</span>
+    </a>`).join("");
 }
 
 function renderList() {
-  list.innerHTML = catalogue.map((plugin) => {
-    let badges = `<span class="badge missing">Not built</span>`;
-    let actions = "";
+  list.innerHTML = catalogue.map((plugin, index) => {
+    let actions = `<span class="quiet">Not built</span>`;
     if (platform === "windows" && plugin.built) {
-      badges = `<span class="badge ready">Windows app</span><span class="badge ready">Windows VST3</span>`;
-      actions = `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app")}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3")}`;
+      actions = `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app", false)}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3", false)}`;
     }
     if (platform !== "windows" && plugin.built && manifest.files[`${plugin.slug}-macos-app.zip`]) {
-      badges = `<span class="badge ready">Mac app</span><span class="badge ready">Mac VST3</span><span class="badge ready">Audio Unit</span>`;
-      actions = `${downloadLink(`${plugin.slug}-macos-app.zip`, "Mac app")}${downloadLink(`${plugin.slug}-macos-vst3.zip`, "VST3")}${downloadLink(`${plugin.slug}-macos-au.zip`, "Audio Unit")}`;
+      actions = `${downloadLink(`${plugin.slug}-macos-app.zip`, "Mac app", false)}${downloadLink(`${plugin.slug}-macos-vst3.zip`, "VST3", false)}${downloadLink(`${plugin.slug}-macos-au.zip`, "Audio Unit", false)}`;
     }
-    return `<article>
-      <div class="index">${plugin.id}</div>
-      <h2>${plugin.name}</h2>
-      <p class="summary">${plugin.summary}</p>
-      <div class="badges">${badges}</div>
-      <div class="actions">${actions}</div>
+    return `<article id="${plugin.slug}">
+      <div class="card-kicker"><span>${plugin.id}</span><span>${kinds[plugin.slug] || "Plugin"}</span></div>
+      <div class="preview"><span class="tile" style="--tile:${tileColor(index)}">${initials(plugin.name)}</span></div>
+      <div class="card-body">
+        <h3>${plugin.name}</h3>
+        <p class="summary">${plugin.summary}</p>
+        <div class="actions">${actions}</div>
+      </div>
     </article>`;
   }).join("");
 }
@@ -82,6 +123,7 @@ Promise.all([
 ]).then(([loaded, files]) => {
   catalogue = loaded.plugins;
   manifest = files;
+  renderMarks();
   setPlatform("windows");
 }).catch((error) => {
   list.textContent = `The catalogue could not be read (${error.message}).`;

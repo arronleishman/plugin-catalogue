@@ -8,27 +8,33 @@
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <div class="mark">Arron Leishman</div>
-      <div class="mark">Private plugin suite</div>
+    <header class="top">
+      <div class="brand">Arron Leishman</div>
+      <nav aria-label="Platform">
+        <button id="show-windows" type="button" aria-pressed="true">Windows</button>
+        <button id="show-mac" type="button" aria-pressed="false">macOS</button>
+      </nav>
     </header>
     <section class="hero">
-      <h1>Nineteen plugins.<br><em>One catalogue.</em></h1>
-      <p class="lede">Open an app. It starts with a test tone until you open a song. After that, each window starts on the same song. Use Open, or drop a wav, aiff, or flac. Pause and Restart are on the row above the file name. Windows builds are an app and a VST3. Mac builds are an app, a VST3, and an Audio Unit, for Apple silicon. Resonance and Isolation are listed because they are part of the suite, and they are not built.</p>
-      <div class="banner">
-        <strong>Mac apps are compiled for Apple silicon. auval has not been run.</strong>
-        Choose macOS and download a standalone app. The files are ad-hoc signed and not notarized, so the first open may need a right-click and Open. Audio Units were produced and have not been checked with auval. A host may refuse them. An Intel Mac cannot run these files. Nobody has listened. Windows downloads will not run on a MacBook.
+      <div class="hero-copy">
+        <p class="kicker">01 / Plugins</p>
+        <p class="eyebrow">Nineteen plugins · Windows and Apple silicon</p>
+        <h1>Nineteen plugins.<br>One <span>catalogue</span>.</h1>
+        <p class="lede">Open an app. It starts with a test tone until you open a song. After that, each window starts on the same song. Use Open, or drop a wav, aiff, or flac. Pause and Restart sit above the file name.</p>
+        <div class="hero-actions" id="packs"></div>
+        <p class="note">Mac apps are compiled for Apple silicon. They are ad-hoc signed and not notarized, so the first open may need a right-click and Open. auval has not been run, and a host may refuse an Audio Unit. An Intel Mac cannot run these files. Nobody has listened. Windows downloads will not run on a MacBook.</p>
+        <p id="mac-note" class="note hidden">These Mac files were built on a GitHub macOS 15 runner on 28 November 2026. The DSP tests passed there: 47720 assertions in 18 cases. pluginval did not run on them. Put a VST3 in ~/Library/Audio/Plug-Ins/VST3 and an Audio Unit in ~/Library/Audio/Plug-Ins/Components. The build kit is there if you want to compile them yourself.</p>
       </div>
+      <div class="marks" id="marks" aria-label="Plugins"></div>
     </section>
-    <div class="toolbar">
-      <button id="show-windows" type="button" aria-pressed="true">Windows</button>
-      <button id="show-mac" type="button" aria-pressed="false">macOS</button>
-    </div>
-    <p id="mac-note" class="banner hidden">These files were built on a GitHub macOS 15 runner on 28 November 2026, target arm64. The DSP tests passed there: 47720 assertions in 18 cases. pluginval and auval did not run on the Mac binaries, and nobody has opened them on a Mac. Unzip an app. If macOS says it cannot be opened, right-click the app and choose Open. Put a VST3 in ~/Library/Audio/Plug-Ins/VST3 and an Audio Unit in ~/Library/Audio/Plug-Ins/Components. The build kit is still there if you want to compile them yourself.</p>
-    <div class="packs" id="packs"></div>
-    <div class="grid" id="list"></div>
+    <section class="lineup">
+      <p class="kicker">02 / Lineup</p>
+      <h2>Pick a plugin to download.</h2>
+      <div class="grid" id="list"></div>
+    </section>
     <footer>
-      <p>pluginval v1.0.4 strictness 5 passed on the Windows VST3s. The Mac binaries were compiled on GitHub Actions and have not been opened on a Mac. auval has not been run. Nobody has listened. This page is public.</p>
+      <p>pluginval v1.0.4 strictness 5 passed on the Windows VST3s. The Mac binaries were compiled on GitHub Actions and have not been opened on a Mac. auval has not been run. This page is public.</p>
+      <p>Arron Leishman</p>
     </footer>
   </div>
   <script src="catalogue.js"></script>
