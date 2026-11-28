@@ -31,11 +31,6 @@ const kinds = {
   isolation: "Later"
 };
 
-function megabytes(bytes) {
-  if (!bytes) return "";
-  return ` · ${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-}
-
 const onGitHub = location.hostname.endsWith("github.io");
 const releaseBase = "https://github.com/arronleishman/plugin-catalogue/releases/download/catalogue/";
 
@@ -58,7 +53,7 @@ function downloadLink(file, label, primary) {
     return `<span class="button${size}" aria-disabled="true">${label} not packaged</span>`;
   }
   const tone = primary ? " primary" : "";
-  return `<a class="button${tone}${size}" href="${downloadHref(file)}" download>${label}${megabytes(info.bytes)}</a>`;
+  return `<a class="button${tone}${size}" href="${downloadHref(file)}" download>${label}</a>`;
 }
 
 function renderPacks() {
