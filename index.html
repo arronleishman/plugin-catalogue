@@ -4,16 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plugins — Arron Leishman</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <div class="wrap">
     <header class="top">
       <div class="brand">Arron Leishman</div>
-      <nav aria-label="Platform">
-        <button id="show-windows" type="button" aria-pressed="true">Windows</button>
-        <button id="show-mac" type="button" aria-pressed="false">macOS</button>
-      </nav>
     </header>
     <section class="hero">
       <div class="hero-copy">
@@ -22,8 +18,7 @@
         <h1>Nineteen plugins.<br>One <span>catalogue</span>.</h1>
         <p class="lede">Open an app. It starts with a test tone until you open a song. After that, each window starts on the same song. Use Open, or drop a wav, aiff, or flac. Pause and Restart sit above the file name.</p>
         <div class="hero-actions" id="packs"></div>
-        <p class="note">Mac apps are compiled for Apple silicon. They are ad-hoc signed and not notarized, so the first open may need a right-click and Open. auval has not been run, and a host may refuse an Audio Unit. An Intel Mac cannot run these files. Nobody has listened. Windows downloads will not run on a MacBook.</p>
-        <p id="mac-note" class="note hidden">These Mac files were built on a GitHub macOS 15 runner on 28 November 2026. The DSP tests passed there: 47720 assertions in 18 cases. pluginval did not run on them. SuperRack Performer uses the VST3. Logic uses the Audio Unit. The steps are in the Hosts section.</p>
+        <p class="note">Each download holds a Windows installer and a Mac installer. The Mac files are Apple silicon only, ad-hoc signed, and not notarized. auval has not been run. Nobody has listened.</p>
       </div>
       <div class="marks" id="marks" aria-label="Plugins"></div>
     </section>
@@ -57,6 +52,6 @@
       <p>Arron Leishman</p>
     </footer>
   </div>
-  <script src="catalogue.js?v=3"></script>
+  <script src="catalogue.js?v=4"></script>
 </body>
 </html>

@@ -1,9 +1,6 @@
 const list = document.querySelector("#list");
 const packs = document.querySelector("#packs");
 const marks = document.querySelector("#marks");
-const windowsButton = document.querySelector("#show-windows");
-const macButton = document.querySelector("#show-mac");
-let platform = "windows";
 let catalogue = [];
 let manifest = { files: {} };
 
@@ -62,22 +59,9 @@ function downloadLink(file, label, primary) {
 }
 
 function renderPacks() {
-  if (manifest.files["all-installers.zip"]) {
-    packs.innerHTML = downloadLink("all-installers.zip", "Download every plugin", true);
-    return;
-  }
-  const files = platform === "windows"
-    ? [
-        ["all-windows-apps.zip", "Download Windows apps", true],
-        ["all-windows-vst3.zip", "Windows VST3", false]
-      ]
-    : [
-        ["all-macos-apps.zip", "Download Mac apps", true],
-        ["all-macos-vst3.zip", "Mac VST3", false],
-        ["all-macos-au.zip", "Audio Units", false],
-        ["mac-build-kit.zip", "Build kit", false]
-      ];
-  packs.innerHTML = files.map(([file, label, primary]) => downloadLink(file, label, primary)).join("");
+  packs.innerHTML = manifest.files["all-installers.zip"]
+    ? downloadLink("all-installers.zip", "Download every plugin", true)
+    : "";
 }
 
 function renderMarks() {
@@ -94,10 +78,8 @@ function renderList() {
     let actions = `<span class="quiet">Not built</span>`;
     if (plugin.built && manifest.files[installer]) {
       actions = downloadLink(installer, "Download", true);
-    } else if (platform === "windows" && plugin.built) {
-      actions = `${downloadLink(`${plugin.slug}-windows-app.zip`, "Windows app", false)}${downloadLink(`${plugin.slug}-windows-vst3.zip`, "VST3", false)}`;
-    } else if (platform !== "windows" && plugin.built && manifest.files[`${plugin.slug}-macos-app.zip`]) {
-      actions = `${downloadLink(`${plugin.slug}-macos-app.zip`, "Mac app", false)}${downloadLink(`${plugin.slug}-macos-vst3.zip`, "VST3", false)}${downloadLink(`${plugin.slug}-macos-au.zip`, "Audio Unit", false)}`;
+    } else if (plugin.built) {
+      actions = `<span class="quiet">Not packaged</span>`;
     }
     return `<article id="${plugin.slug}">
       <div class="card-kicker"><span>${plugin.id}</span><span>${kinds[plugin.slug] || "Plugin"}</span></div>
@@ -111,18 +93,6 @@ function renderList() {
   }).join("");
 }
 
-function setPlatform(next) {
-  platform = next;
-  windowsButton.setAttribute("aria-pressed", String(next === "windows"));
-  macButton.setAttribute("aria-pressed", String(next === "mac"));
-  document.querySelector("#mac-note").classList.toggle("hidden", next !== "mac");
-  renderPacks();
-  renderList();
-}
-
-windowsButton.addEventListener("click", () => setPlatform("windows"));
-macButton.addEventListener("click", () => setPlatform("mac"));
-
 Promise.all([
   fetch("catalogue.json").then((response) => response.json()),
   fetch(onGitHub ? "manifest.json" : "downloads/manifest.json").then((response) => response.ok ? response.json() : { files: {} })
@@ -130,7 +100,8 @@ Promise.all([
   catalogue = loaded.plugins;
   manifest = files;
   renderMarks();
-  setPlatform("windows");
+  renderPacks();
+  renderList();
 }).catch((error) => {
   list.textContent = `The catalogue could not be read (${error.message}).`;
 });
