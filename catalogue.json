@@ -17,10 +17,12 @@
     { "id": "14", "slug": "modulation", "name": "Modulation", "folder": "Modulation", "summary": "Chorus, vibrato, and tremolo.", "built": true },
     { "id": "15", "slug": "doubler", "name": "Doubler", "folder": "Doubler", "summary": "Short delays and width.", "built": true },
     { "id": "16", "slug": "space", "name": "Space", "folder": "Space", "summary": "A small room made from combs and allpasses.", "built": true },
-    { "id": "17", "slug": "resonance", "name": "Resonance", "folder": "", "summary": "Not built. It stays experimental until its own tests exist.", "built": false },
+    { "id": "17", "slug": "resonance", "name": "Resonance", "folder": "Resonance", "summary": "Three dynamic cuts. Experimental. It is not a full spectral resonance suppressor.", "built": true },
     { "id": "18", "slug": "drum-strip", "name": "Drum Strip", "folder": "Drum Strip", "summary": "Gate, body, squeeze, and drive.", "built": true },
     { "id": "19", "slug": "vocal-strip", "name": "Vocal Strip", "folder": "Vocal Strip", "summary": "Tone, squeeze, and air.", "built": true },
     { "id": "20", "slug": "bass-strip", "name": "Bass Strip", "folder": "Bass Strip", "summary": "Weight, squeeze, and drive.", "built": true },
-    { "id": "21", "slug": "isolation", "name": "Isolation", "folder": "", "summary": "Not built. Vocal bleed reduction has not been started.", "built": false }
+    { "id": "21", "slug": "isolation", "name": "Isolation", "folder": "Isolation", "summary": "An expander for the gaps between phrases. It does not remove bleed while someone is singing. Experimental.", "built": true },
+    { "id": "22", "slug": "voice", "name": "Voice", "folder": "Voice", "summary": "Low and high cut, body, presence, air, ess, squeeze, and grit.", "built": true },
+    { "id": "23", "slug": "impact", "name": "Impact", "folder": "Impact", "summary": "Crush the attack, slam the level, and add grit.", "built": true }
   ]
 }
