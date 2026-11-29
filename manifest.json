@@ -1,368 +1,380 @@
 {
-  "built": "2026-11-28",
-  "files": {
-    "all-installers.zip": {
-      "bytes": 193290202
-    },
-    "all-macos-apps.zip": {
-      "bytes": 67926011
-    },
-    "all-macos-au.zip": {
-      "bytes": 65364054
-    },
-    "all-macos-vst3.zip": {
-      "bytes": 67161597
-    },
-    "all-windows-apps.zip": {
-      "bytes": 63186185
-    },
-    "all-windows-vst3.zip": {
-      "bytes": 60928120
-    },
-    "bass-strip-installers.zip": {
-      "bytes": 10169688
-    },
-    "bass-strip-macos-app.zip": {
-      "bytes": 3571336
-    },
-    "bass-strip-macos-au.zip": {
-      "bytes": 3435981
-    },
-    "bass-strip-macos-vst3.zip": {
-      "bytes": 3531466
-    },
-    "bass-strip-windows-app.zip": {
-      "bytes": 3326166
-    },
-    "bass-strip-windows-vst3.zip": {
-      "bytes": 3207394
-    },
-    "bus-compressor-installers.zip": {
-      "bytes": 10181767
-    },
-    "bus-compressor-macos-app.zip": {
-      "bytes": 3577761
-    },
-    "bus-compressor-macos-au.zip": {
-      "bytes": 3442775
-    },
-    "bus-compressor-macos-vst3.zip": {
-      "bytes": 3537180
-    },
-    "bus-compressor-windows-app.zip": {
-      "bytes": 3325648
-    },
-    "bus-compressor-windows-vst3.zip": {
-      "bytes": 3206829
-    },
-    "clip-installers.zip": {
-      "bytes": 10172955
-    },
-    "clip-macos-app.zip": {
-      "bytes": 3573010
-    },
-    "clip-macos-au.zip": {
-      "bytes": 3438446
-    },
-    "clip-macos-vst3.zip": {
-      "bytes": 3532907
-    },
-    "clip-windows-app.zip": {
-      "bytes": 3325435
-    },
-    "clip-windows-vst3.zip": {
-      "bytes": 3206545
-    },
-    "colour-installers.zip": {
-      "bytes": 10181556
-    },
-    "colour-macos-app.zip": {
-      "bytes": 3577591
-    },
-    "colour-macos-au.zip": {
-      "bytes": 3442780
-    },
-    "colour-macos-vst3.zip": {
-      "bytes": 3537010
-    },
-    "colour-windows-app.zip": {
-      "bytes": 3325457
-    },
-    "colour-windows-vst3.zip": {
-      "bytes": 3206564
-    },
-    "de-esser-installers.zip": {
-      "bytes": 10181975
-    },
-    "de-esser-macos-app.zip": {
-      "bytes": 3577506
-    },
-    "de-esser-macos-au.zip": {
-      "bytes": 3442803
-    },
-    "de-esser-macos-vst3.zip": {
-      "bytes": 3537044
-    },
-    "de-esser-windows-app.zip": {
-      "bytes": 3325978
-    },
-    "de-esser-windows-vst3.zip": {
-      "bytes": 3207225
-    },
-    "doubler-installers.zip": {
-      "bytes": 10178897
-    },
-    "doubler-macos-app.zip": {
-      "bytes": 3575728
-    },
-    "doubler-macos-au.zip": {
-      "bytes": 3441357
-    },
-    "doubler-macos-vst3.zip": {
-      "bytes": 3535689
-    },
-    "doubler-windows-app.zip": {
-      "bytes": 3325787
-    },
-    "doubler-windows-vst3.zip": {
-      "bytes": 3207014
-    },
-    "drum-strip-installers.zip": {
-      "bytes": 10169699
-    },
-    "drum-strip-macos-app.zip": {
-      "bytes": 3571338
-    },
-    "drum-strip-macos-au.zip": {
-      "bytes": 3435983
-    },
-    "drum-strip-macos-vst3.zip": {
-      "bytes": 3531469
-    },
-    "drum-strip-windows-app.zip": {
-      "bytes": 3326170
-    },
-    "drum-strip-windows-vst3.zip": {
-      "bytes": 3207401
-    },
-    "dynamic-eq-installers.zip": {
-      "bytes": 10181742
-    },
-    "dynamic-eq-macos-app.zip": {
-      "bytes": 3577572
-    },
-    "dynamic-eq-macos-au.zip": {
-      "bytes": 3442784
-    },
-    "dynamic-eq-macos-vst3.zip": {
-      "bytes": 3537084
-    },
-    "dynamic-eq-windows-app.zip": {
-      "bytes": 3325954
-    },
-    "dynamic-eq-windows-vst3.zip": {
-      "bytes": 3207164
-    },
-    "echo-installers.zip": {
-      "bytes": 10178890
-    },
-    "echo-macos-app.zip": {
-      "bytes": 3575657
-    },
-    "echo-macos-au.zip": {
-      "bytes": 3441352
-    },
-    "echo-macos-vst3.zip": {
-      "bytes": 3535636
-    },
-    "echo-windows-app.zip": {
-      "bytes": 3325938
-    },
-    "echo-windows-vst3.zip": {
-      "bytes": 3207054
-    },
-    "equaliser-installers.zip": {
-      "bytes": 10173615
-    },
-    "equaliser-macos-app.zip": {
-      "bytes": 3573129
-    },
-    "equaliser-macos-au.zip": {
-      "bytes": 3438422
-    },
-    "equaliser-macos-vst3.zip": {
-      "bytes": 3533100
-    },
-    "equaliser-windows-app.zip": {
-      "bytes": 3326005
-    },
-    "equaliser-windows-vst3.zip": {
-      "bytes": 3207264
-    },
-    "fast-compressor-installers.zip": {
-      "bytes": 10181625
-    },
-    "fast-compressor-macos-app.zip": {
-      "bytes": 3577779
-    },
-    "fast-compressor-macos-au.zip": {
-      "bytes": 3442753
-    },
-    "fast-compressor-macos-vst3.zip": {
-      "bytes": 3537161
-    },
-    "fast-compressor-windows-app.zip": {
-      "bytes": 3325649
-    },
-    "fast-compressor-windows-vst3.zip": {
-      "bytes": 3206830
-    },
-    "gate-installers.zip": {
-      "bytes": 10181347
-    },
-    "gate-macos-app.zip": {
-      "bytes": 3577577
-    },
-    "gate-macos-au.zip": {
-      "bytes": 3442735
-    },
-    "gate-macos-vst3.zip": {
-      "bytes": 3536885
-    },
-    "gate-windows-app.zip": {
-      "bytes": 3325586
-    },
-    "gate-windows-vst3.zip": {
-      "bytes": 3206761
-    },
-    "limiter-installers.zip": {
-      "bytes": 10180977
-    },
-    "limiter-macos-app.zip": {
-      "bytes": 3577652
-    },
-    "limiter-macos-au.zip": {
-      "bytes": 3442802
-    },
-    "limiter-macos-vst3.zip": {
-      "bytes": 3537039
-    },
-    "limiter-windows-app.zip": {
-      "bytes": 3325178
-    },
-    "limiter-windows-vst3.zip": {
-      "bytes": 3206399
-    },
-    "mac-build-kit.zip": {
-      "bytes": 160679
-    },
-    "modulation-installers.zip": {
-      "bytes": 10179601
-    },
-    "modulation-macos-app.zip": {
-      "bytes": 3575799
-    },
-    "modulation-macos-au.zip": {
-      "bytes": 3441533
-    },
-    "modulation-macos-vst3.zip": {
-      "bytes": 3535753
-    },
-    "modulation-windows-app.zip": {
-      "bytes": 3326374
-    },
-    "modulation-windows-vst3.zip": {
-      "bytes": 3207433
-    },
-    "smooth-compressor-installers.zip": {
-      "bytes": 10182071
-    },
-    "smooth-compressor-macos-app.zip": {
-      "bytes": 3577870
-    },
-    "smooth-compressor-macos-au.zip": {
-      "bytes": 3442846
-    },
-    "smooth-compressor-macos-vst3.zip": {
-      "bytes": 3537250
-    },
-    "smooth-compressor-windows-app.zip": {
-      "bytes": 3325550
-    },
-    "smooth-compressor-windows-vst3.zip": {
-      "bytes": 3206877
-    },
-    "space-installers.zip": {
-      "bytes": 10179170
-    },
-    "space-macos-app.zip": {
-      "bytes": 3575685
-    },
-    "space-macos-au.zip": {
-      "bytes": 3441298
-    },
-    "space-macos-vst3.zip": {
-      "bytes": 3535640
-    },
-    "space-windows-app.zip": {
-      "bytes": 3326276
-    },
-    "space-windows-vst3.zip": {
-      "bytes": 3207303
-    },
-    "transient-installers.zip": {
-      "bytes": 10181285
-    },
-    "transient-macos-app.zip": {
-      "bytes": 3577694
-    },
-    "transient-macos-au.zip": {
-      "bytes": 3442663
-    },
-    "transient-macos-vst3.zip": {
-      "bytes": 3537008
-    },
-    "transient-windows-app.zip": {
-      "bytes": 3325432
-    },
-    "transient-windows-vst3.zip": {
-      "bytes": 3206641
-    },
-    "utility-installers.zip": {
-      "bytes": 10152606
-    },
-    "utility-macos-app.zip": {
-      "bytes": 3564393
-    },
-    "utility-macos-au.zip": {
-      "bytes": 3429214
-    },
-    "utility-macos-vst3.zip": {
-      "bytes": 3525201
-    },
-    "utility-windows-app.zip": {
-      "bytes": 3321459
-    },
-    "utility-windows-vst3.zip": {
-      "bytes": 3202976
-    },
-    "vocal-strip-installers.zip": {
-      "bytes": 10169696
-    },
-    "vocal-strip-macos-app.zip": {
-      "bytes": 3571330
-    },
-    "vocal-strip-macos-au.zip": {
-      "bytes": 3435923
-    },
-    "vocal-strip-macos-vst3.zip": {
-      "bytes": 3531471
-    },
-    "vocal-strip-windows-app.zip": {
-      "bytes": 3326167
-    },
-    "vocal-strip-windows-vst3.zip": {
-      "bytes": 3207412
-    }
-  }
+    "built":  "2026-11-29",
+    "files":  {
+                  "all-installers.zip":  {
+                                             "bytes":  315711254
+                                         },
+                  "all-macos-apps.zip":  {
+                                             "bytes":  67926011
+                                         },
+                  "all-macos-au.zip":  {
+                                           "bytes":  65364054
+                                       },
+                  "all-macos-vst3.zip":  {
+                                             "bytes":  67161597
+                                         },
+                  "all-windows-apps.zip":  {
+                                               "bytes":  63186185
+                                           },
+                  "all-windows-vst3.zip":  {
+                                               "bytes":  60928120
+                                           },
+                  "bass-strip-installers.zip":  {
+                                                    "bytes":  10169688
+                                                },
+                  "bass-strip-macos-app.zip":  {
+                                                   "bytes":  3571336
+                                               },
+                  "bass-strip-macos-au.zip":  {
+                                                  "bytes":  3435981
+                                              },
+                  "bass-strip-macos-vst3.zip":  {
+                                                    "bytes":  3531466
+                                                },
+                  "bass-strip-windows-app.zip":  {
+                                                     "bytes":  3326166
+                                                 },
+                  "bass-strip-windows-vst3.zip":  {
+                                                      "bytes":  3207394
+                                                  },
+                  "bus-compressor-installers.zip":  {
+                                                        "bytes":  10181767
+                                                    },
+                  "bus-compressor-macos-app.zip":  {
+                                                       "bytes":  3577761
+                                                   },
+                  "bus-compressor-macos-au.zip":  {
+                                                      "bytes":  3442775
+                                                  },
+                  "bus-compressor-macos-vst3.zip":  {
+                                                        "bytes":  3537180
+                                                    },
+                  "bus-compressor-windows-app.zip":  {
+                                                         "bytes":  3325648
+                                                     },
+                  "bus-compressor-windows-vst3.zip":  {
+                                                          "bytes":  3206829
+                                                      },
+                  "clip-installers.zip":  {
+                                              "bytes":  10172955
+                                          },
+                  "clip-macos-app.zip":  {
+                                             "bytes":  3573010
+                                         },
+                  "clip-macos-au.zip":  {
+                                            "bytes":  3438446
+                                        },
+                  "clip-macos-vst3.zip":  {
+                                              "bytes":  3532907
+                                          },
+                  "clip-windows-app.zip":  {
+                                               "bytes":  3325435
+                                           },
+                  "clip-windows-vst3.zip":  {
+                                                "bytes":  3206545
+                                            },
+                  "colour-installers.zip":  {
+                                                "bytes":  10181556
+                                            },
+                  "colour-macos-app.zip":  {
+                                               "bytes":  3577591
+                                           },
+                  "colour-macos-au.zip":  {
+                                              "bytes":  3442780
+                                          },
+                  "colour-macos-vst3.zip":  {
+                                                "bytes":  3537010
+                                            },
+                  "colour-windows-app.zip":  {
+                                                 "bytes":  3325457
+                                             },
+                  "colour-windows-vst3.zip":  {
+                                                  "bytes":  3206564
+                                              },
+                  "de-esser-installers.zip":  {
+                                                  "bytes":  10181975
+                                              },
+                  "de-esser-macos-app.zip":  {
+                                                 "bytes":  3577506
+                                             },
+                  "de-esser-macos-au.zip":  {
+                                                "bytes":  3442803
+                                            },
+                  "de-esser-macos-vst3.zip":  {
+                                                  "bytes":  3537044
+                                              },
+                  "de-esser-windows-app.zip":  {
+                                                   "bytes":  3325978
+                                               },
+                  "de-esser-windows-vst3.zip":  {
+                                                    "bytes":  3207225
+                                                },
+                  "doubler-installers.zip":  {
+                                                 "bytes":  10178897
+                                             },
+                  "doubler-macos-app.zip":  {
+                                                "bytes":  3575728
+                                            },
+                  "doubler-macos-au.zip":  {
+                                               "bytes":  3441357
+                                           },
+                  "doubler-macos-vst3.zip":  {
+                                                 "bytes":  3535689
+                                             },
+                  "doubler-windows-app.zip":  {
+                                                  "bytes":  3325787
+                                              },
+                  "doubler-windows-vst3.zip":  {
+                                                   "bytes":  3207014
+                                               },
+                  "drum-strip-installers.zip":  {
+                                                    "bytes":  10169699
+                                                },
+                  "drum-strip-macos-app.zip":  {
+                                                   "bytes":  3571338
+                                               },
+                  "drum-strip-macos-au.zip":  {
+                                                  "bytes":  3435983
+                                              },
+                  "drum-strip-macos-vst3.zip":  {
+                                                    "bytes":  3531469
+                                                },
+                  "drum-strip-windows-app.zip":  {
+                                                     "bytes":  3326170
+                                                 },
+                  "drum-strip-windows-vst3.zip":  {
+                                                      "bytes":  3207401
+                                                  },
+                  "dynamic-eq-installers.zip":  {
+                                                    "bytes":  10181742
+                                                },
+                  "dynamic-eq-macos-app.zip":  {
+                                                   "bytes":  3577572
+                                               },
+                  "dynamic-eq-macos-au.zip":  {
+                                                  "bytes":  3442784
+                                              },
+                  "dynamic-eq-macos-vst3.zip":  {
+                                                    "bytes":  3537084
+                                                },
+                  "dynamic-eq-windows-app.zip":  {
+                                                     "bytes":  3325954
+                                                 },
+                  "dynamic-eq-windows-vst3.zip":  {
+                                                      "bytes":  3207164
+                                                  },
+                  "echo-installers.zip":  {
+                                              "bytes":  10178890
+                                          },
+                  "echo-macos-app.zip":  {
+                                             "bytes":  3575657
+                                         },
+                  "echo-macos-au.zip":  {
+                                            "bytes":  3441352
+                                        },
+                  "echo-macos-vst3.zip":  {
+                                              "bytes":  3535636
+                                          },
+                  "echo-windows-app.zip":  {
+                                               "bytes":  3325938
+                                           },
+                  "echo-windows-vst3.zip":  {
+                                                "bytes":  3207054
+                                            },
+                  "equaliser-installers.zip":  {
+                                                   "bytes":  10173615
+                                               },
+                  "equaliser-macos-app.zip":  {
+                                                  "bytes":  3573129
+                                              },
+                  "equaliser-macos-au.zip":  {
+                                                 "bytes":  3438422
+                                             },
+                  "equaliser-macos-vst3.zip":  {
+                                                   "bytes":  3533100
+                                               },
+                  "equaliser-windows-app.zip":  {
+                                                    "bytes":  3326005
+                                                },
+                  "equaliser-windows-vst3.zip":  {
+                                                     "bytes":  3207264
+                                                 },
+                  "fast-compressor-installers.zip":  {
+                                                         "bytes":  10181625
+                                                     },
+                  "fast-compressor-macos-app.zip":  {
+                                                        "bytes":  3577779
+                                                    },
+                  "fast-compressor-macos-au.zip":  {
+                                                       "bytes":  3442753
+                                                   },
+                  "fast-compressor-macos-vst3.zip":  {
+                                                         "bytes":  3537161
+                                                     },
+                  "fast-compressor-windows-app.zip":  {
+                                                          "bytes":  3325649
+                                                      },
+                  "fast-compressor-windows-vst3.zip":  {
+                                                           "bytes":  3206830
+                                                       },
+                  "gate-installers.zip":  {
+                                              "bytes":  10181347
+                                          },
+                  "gate-macos-app.zip":  {
+                                             "bytes":  3577577
+                                         },
+                  "gate-macos-au.zip":  {
+                                            "bytes":  3442735
+                                        },
+                  "gate-macos-vst3.zip":  {
+                                              "bytes":  3536885
+                                          },
+                  "gate-windows-app.zip":  {
+                                               "bytes":  3325586
+                                           },
+                  "gate-windows-vst3.zip":  {
+                                                "bytes":  3206761
+                                            },
+                  "limiter-installers.zip":  {
+                                                 "bytes":  10180977
+                                             },
+                  "limiter-macos-app.zip":  {
+                                                "bytes":  3577652
+                                            },
+                  "limiter-macos-au.zip":  {
+                                               "bytes":  3442802
+                                           },
+                  "limiter-macos-vst3.zip":  {
+                                                 "bytes":  3537039
+                                             },
+                  "limiter-windows-app.zip":  {
+                                                  "bytes":  3325178
+                                              },
+                  "limiter-windows-vst3.zip":  {
+                                                   "bytes":  3206399
+                                               },
+                  "mac-build-kit.zip":  {
+                                            "bytes":  160679
+                                        },
+                  "modulation-installers.zip":  {
+                                                    "bytes":  10179601
+                                                },
+                  "modulation-macos-app.zip":  {
+                                                   "bytes":  3575799
+                                               },
+                  "modulation-macos-au.zip":  {
+                                                  "bytes":  3441533
+                                              },
+                  "modulation-macos-vst3.zip":  {
+                                                    "bytes":  3535753
+                                                },
+                  "modulation-windows-app.zip":  {
+                                                     "bytes":  3326374
+                                                 },
+                  "modulation-windows-vst3.zip":  {
+                                                      "bytes":  3207433
+                                                  },
+                  "smooth-compressor-installers.zip":  {
+                                                           "bytes":  10182071
+                                                       },
+                  "smooth-compressor-macos-app.zip":  {
+                                                          "bytes":  3577870
+                                                      },
+                  "smooth-compressor-macos-au.zip":  {
+                                                         "bytes":  3442846
+                                                     },
+                  "smooth-compressor-macos-vst3.zip":  {
+                                                           "bytes":  3537250
+                                                       },
+                  "smooth-compressor-windows-app.zip":  {
+                                                            "bytes":  3325550
+                                                        },
+                  "smooth-compressor-windows-vst3.zip":  {
+                                                             "bytes":  3206877
+                                                         },
+                  "space-installers.zip":  {
+                                               "bytes":  10179170
+                                           },
+                  "space-macos-app.zip":  {
+                                              "bytes":  3575685
+                                          },
+                  "space-macos-au.zip":  {
+                                             "bytes":  3441298
+                                         },
+                  "space-macos-vst3.zip":  {
+                                               "bytes":  3535640
+                                           },
+                  "space-windows-app.zip":  {
+                                                "bytes":  3326276
+                                            },
+                  "space-windows-vst3.zip":  {
+                                                 "bytes":  3207303
+                                             },
+                  "transient-installers.zip":  {
+                                                   "bytes":  10181285
+                                               },
+                  "transient-macos-app.zip":  {
+                                                  "bytes":  3577694
+                                              },
+                  "transient-macos-au.zip":  {
+                                                 "bytes":  3442663
+                                             },
+                  "transient-macos-vst3.zip":  {
+                                                   "bytes":  3537008
+                                               },
+                  "transient-windows-app.zip":  {
+                                                    "bytes":  3325432
+                                                },
+                  "transient-windows-vst3.zip":  {
+                                                     "bytes":  3206641
+                                                 },
+                  "utility-installers.zip":  {
+                                                 "bytes":  10152606
+                                             },
+                  "utility-macos-app.zip":  {
+                                                "bytes":  3564393
+                                            },
+                  "utility-macos-au.zip":  {
+                                               "bytes":  3429214
+                                           },
+                  "utility-macos-vst3.zip":  {
+                                                 "bytes":  3525201
+                                             },
+                  "utility-windows-app.zip":  {
+                                                  "bytes":  3321459
+                                              },
+                  "utility-windows-vst3.zip":  {
+                                                   "bytes":  3202976
+                                               },
+                  "vocal-strip-installers.zip":  {
+                                                     "bytes":  10169696
+                                                 },
+                  "vocal-strip-macos-app.zip":  {
+                                                    "bytes":  3571330
+                                                },
+                  "vocal-strip-macos-au.zip":  {
+                                                   "bytes":  3435923
+                                               },
+                  "vocal-strip-macos-vst3.zip":  {
+                                                     "bytes":  3531471
+                                                 },
+                  "vocal-strip-windows-app.zip":  {
+                                                      "bytes":  3326167
+                                                  },
+                  "vocal-strip-windows-vst3.zip":  {
+                                                       "bytes":  3207412
+                                                   },
+                  "impact-installers.zip":  {
+                                                "bytes":  13735391
+                                            },
+                  "voice-installers.zip":  {
+                                               "bytes":  13737999
+                                           },
+                  "isolation-installers.zip":  {
+                                                   "bytes":  13734564
+                                               },
+                  "resonance-installers.zip":  {
+                                                   "bytes":  13736497
+                                               }
+              }
 }
