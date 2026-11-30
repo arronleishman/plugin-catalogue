@@ -2,7 +2,7 @@
     "built":  "2026-11-30",
     "files":  {
                   "all-installers.zip":  {
-                                             "bytes":  583206568
+                                             "bytes":  686139838
                                          },
                   "all-macos-apps.zip":  {
                                              "bytes":  67926011
@@ -20,7 +20,7 @@
                                                "bytes":  60928120
                                            },
                   "bass-strip-installers.zip":  {
-                                                    "bytes":  25335354
+                                                    "bytes":  25395762
                                                 },
                   "bass-strip-macos-app.zip":  {
                                                    "bytes":  3571336
@@ -38,7 +38,7 @@
                                                       "bytes":  3207394
                                                   },
                   "bus-compressor-installers.zip":  {
-                                                        "bytes":  25376078
+                                                        "bytes":  25425314
                                                     },
                   "bus-compressor-macos-app.zip":  {
                                                        "bytes":  3577761
@@ -56,7 +56,7 @@
                                                           "bytes":  3206829
                                                       },
                   "clip-installers.zip":  {
-                                              "bytes":  25340921
+                                              "bytes":  25431151
                                           },
                   "clip-macos-app.zip":  {
                                              "bytes":  3573010
@@ -74,7 +74,7 @@
                                                 "bytes":  3206545
                                             },
                   "colour-installers.zip":  {
-                                                "bytes":  25375726
+                                                "bytes":  25421396
                                             },
                   "colour-macos-app.zip":  {
                                                "bytes":  3577591
@@ -92,7 +92,7 @@
                                                   "bytes":  3206564
                                               },
                   "de-esser-installers.zip":  {
-                                                  "bytes":  25376095
+                                                  "bytes":  25424335
                                               },
                   "de-esser-macos-app.zip":  {
                                                  "bytes":  3577506
@@ -110,7 +110,7 @@
                                                     "bytes":  3207225
                                                 },
                   "doubler-installers.zip":  {
-                                                 "bytes":  25358820
+                                                 "bytes":  25442675
                                              },
                   "doubler-macos-app.zip":  {
                                                 "bytes":  3575728
@@ -128,7 +128,7 @@
                                                    "bytes":  3207014
                                                },
                   "drum-strip-installers.zip":  {
-                                                    "bytes":  25336580
+                                                    "bytes":  25394408
                                                 },
                   "drum-strip-macos-app.zip":  {
                                                    "bytes":  3571338
@@ -146,7 +146,7 @@
                                                       "bytes":  3207401
                                                   },
                   "dynamic-eq-installers.zip":  {
-                                                    "bytes":  25377154
+                                                    "bytes":  25425186
                                                 },
                   "dynamic-eq-macos-app.zip":  {
                                                    "bytes":  3577572
@@ -164,7 +164,7 @@
                                                       "bytes":  3207164
                                                   },
                   "echo-installers.zip":  {
-                                              "bytes":  25359181
+                                              "bytes":  25445645
                                           },
                   "echo-macos-app.zip":  {
                                              "bytes":  3575657
@@ -182,7 +182,7 @@
                                                 "bytes":  3207054
                                             },
                   "equaliser-installers.zip":  {
-                                                   "bytes":  25343194
+                                                   "bytes":  25436226
                                                },
                   "equaliser-macos-app.zip":  {
                                                   "bytes":  3573129
@@ -200,7 +200,7 @@
                                                      "bytes":  3207264
                                                  },
                   "fast-compressor-installers.zip":  {
-                                                         "bytes":  25375752
+                                                         "bytes":  25426842
                                                      },
                   "fast-compressor-macos-app.zip":  {
                                                         "bytes":  3577779
@@ -218,7 +218,7 @@
                                                            "bytes":  3206830
                                                        },
                   "gate-installers.zip":  {
-                                              "bytes":  25377100
+                                              "bytes":  25423570
                                           },
                   "gate-macos-app.zip":  {
                                              "bytes":  3577577
@@ -236,7 +236,7 @@
                                                 "bytes":  3206761
                                             },
                   "limiter-installers.zip":  {
-                                                 "bytes":  25375265
+                                                 "bytes":  25404302
                                              },
                   "limiter-macos-app.zip":  {
                                                 "bytes":  3577652
@@ -257,7 +257,7 @@
                                             "bytes":  160679
                                         },
                   "modulation-installers.zip":  {
-                                                    "bytes":  25360491
+                                                    "bytes":  25444188
                                                 },
                   "modulation-macos-app.zip":  {
                                                    "bytes":  3575799
@@ -275,7 +275,7 @@
                                                       "bytes":  3207433
                                                   },
                   "smooth-compressor-installers.zip":  {
-                                                           "bytes":  25376044
+                                                           "bytes":  25425168
                                                        },
                   "smooth-compressor-macos-app.zip":  {
                                                           "bytes":  3577870
@@ -293,7 +293,7 @@
                                                              "bytes":  3206877
                                                          },
                   "space-installers.zip":  {
-                                               "bytes":  25360729
+                                               "bytes":  25443308
                                            },
                   "space-macos-app.zip":  {
                                               "bytes":  3575685
@@ -311,7 +311,7 @@
                                                  "bytes":  3207303
                                              },
                   "transient-installers.zip":  {
-                                                   "bytes":  25375588
+                                                   "bytes":  25421955
                                                },
                   "transient-macos-app.zip":  {
                                                   "bytes":  3577694
@@ -329,7 +329,7 @@
                                                      "bytes":  3206641
                                                  },
                   "utility-installers.zip":  {
-                                                 "bytes":  25266623
+                                                 "bytes":  25282036
                                              },
                   "utility-macos-app.zip":  {
                                                 "bytes":  3564393
@@ -347,7 +347,7 @@
                                                    "bytes":  3202976
                                                },
                   "vocal-strip-installers.zip":  {
-                                                     "bytes":  25336714
+                                                     "bytes":  25395714
                                                  },
                   "vocal-strip-macos-app.zip":  {
                                                     "bytes":  3571330
@@ -365,16 +365,28 @@
                                                        "bytes":  3207412
                                                    },
                   "impact-installers.zip":  {
-                                                "bytes":  25371778
+                                                "bytes":  25421268
                                             },
                   "voice-installers.zip":  {
-                                               "bytes":  25373630
+                                               "bytes":  25424323
                                            },
                   "isolation-installers.zip":  {
-                                                   "bytes":  25370725
+                                                   "bytes":  25420953
                                                },
                   "resonance-installers.zip":  {
-                                                   "bytes":  25372245
-                                               }
+                                                   "bytes":  25461250
+                                               },
+                  "character-compressor-installers.zip":  {
+                                                              "bytes":  25424954
+                                                          },
+                  "console-installers.zip":  {
+                                                 "bytes":  25414369
+                                             },
+                  "multiband-installers.zip":  {
+                                                   "bytes":  25440086
+                                               },
+                  "replace-installers.zip":  {
+                                                 "bytes":  25410424
+                                             }
               }
 }

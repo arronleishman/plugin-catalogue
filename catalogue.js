@@ -53,7 +53,11 @@ const icons = {
   "bass-strip": `<path d="M4 16 C10 5 22 27 28 16" stroke="#B98444" stroke-width="2.25" fill="none" stroke-linecap="round"/>`,
   isolation: `<path d="M11 9 A7 7 0 0 0 11 23" stroke="#7AE0E8" stroke-width="1.75" fill="none" stroke-linecap="round"/><path d="M21 9 A7 7 0 0 1 21 23" stroke="#7AE0E8" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
   voice: `<path d="M4 18 C9 18 11 8 16 9 C22 10 24 7 28 16" stroke="#9FC4FF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  impact: `<path d="M5 24 H11 L16 6 L21 24 H27" stroke="#F04A6A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`
+  impact: `<path d="M5 24 H11 L16 6 L21 24 H27" stroke="#F04A6A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`,
+  "character-compressor": `<path d="M5 20 C8 20 9 11 12 11 L20 11 C23 11 24 20 27 20 M9 25 H23" stroke="#A3E635" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  console: `<path d="M22 15 A6 6 0 1 1 10 15 A6 6 0 1 1 22 15 M16 15 L19 10.5 M6 26 H26" stroke="#D8B4FE" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  multiband: `<path d="M4 22 H10 V14 H16 V19 H22 V10 H28" stroke="#6EE7B7" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`,
+  replace: `<path d="M4 22 H8 L10 9 L12 22 H18 L20 9 L22 22 H28 M10 26 V27 M20 26 V27" stroke="#FF3EA5" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`
 };
 
 function iconSvg(slug) {
