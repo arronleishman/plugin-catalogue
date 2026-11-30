@@ -31,29 +31,29 @@ const kinds = {
 };
 
 const icons = {
-  utility: `<rect x="11" y="12" width="3.2" height="11" rx="1.2" fill="#D7D4CC"/><rect x="17.8" y="7" width="3.2" height="16" rx="1.2" fill="#D7D4CC"/>`,
-  clip: `<path d="M6 23 H12 L14 12 H18 L20 23 H26" stroke="#E08A55" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>`,
-  equaliser: `<path d="M4 22 C8 22 10 9 16 9 C22 9 24 22 28 22" stroke="#7EB0E8" stroke-width="1.75" fill="none"/>`,
-  gate: `<path d="M5 11 H13 V23 H27" stroke="#5CB87A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`,
-  "fast-compressor": `<rect x="7" y="7" width="3.2" height="17" rx="1.2" fill="#E07A4A"/><rect x="14.4" y="16" width="3.2" height="8" rx="1.2" fill="#E07A4A"/><rect x="21.8" y="10" width="3.2" height="14" rx="1.2" fill="#E07A4A"/>`,
-  "smooth-compressor": `<rect x="7" y="10" width="3.2" height="14" rx="1.2" fill="#E0B15A"/><rect x="14.4" y="13" width="3.2" height="11" rx="1.2" fill="#E0B15A"/><rect x="21.8" y="11" width="3.2" height="13" rx="1.2" fill="#E0B15A"/>`,
-  "bus-compressor": `<rect x="6" y="12" width="3.2" height="12" rx="1.2" fill="#D4A056"/><rect x="11.6" y="8" width="8.8" height="16" rx="1.4" fill="#D4A056"/><rect x="22.8" y="12" width="3.2" height="12" rx="1.2" fill="#D4A056"/>`,
-  colour: `<path d="M6 22 C9 9 23 9 26 22" stroke="#E08A3A" stroke-width="2.25" fill="none" stroke-linecap="round"/>`,
-  transient: `<path d="M5 23 L13 8 L18 23 L27 15" stroke="#E2C15A" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`,
-  "de-esser": `<path d="M4 12 H13 C17 12 17 22 23 22 H28" stroke="#B49CFF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  "dynamic-eq": `<path d="M4 11 H11 C14 11 14 22 16 22 C18 22 18 11 21 11 H28" stroke="#3ECFB2" stroke-width="1.75" fill="none"/>`,
-  limiter: `<path d="M7 9 H25 M6 23 C10 23 11 16 16 16 C21 16 22 23 26 23" stroke="#E8E4DC" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  echo: `<path d="M8 8 V24 M16 13 V24 M24 18 V24" stroke="#7EB0E8" stroke-width="1.75" stroke-linecap="round"/>`,
-  modulation: `<path d="M3 16 C7 16 8 8 13 8 C18 8 18 24 23 24 C28 24 29 16 31 16" stroke="#E67AD4" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  doubler: `<path d="M3 12 C7 12 8 7 13 7 C18 7 18 17 23 17 C28 17 29 12 31 12" stroke="#5DCFE0" stroke-width="1.75" fill="none"/><path d="M3 20 C7 20 8 15 13 15 C18 15 18 25 23 25 C28 25 29 20 31 20" stroke="#5DCFE0" stroke-width="1.75" fill="none" opacity="0.55"/>`,
-  space: `<path d="M6 23 L9 9 C13 14 16 20 20 21 C24 22 26 22 28 23" stroke="#8B93FF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  resonance: `<circle cx="16" cy="16" r="4" stroke="#C8C4BC" stroke-width="1.75" fill="none"/><circle cx="16" cy="16" r="9" stroke="#C8C4BC" stroke-width="1.75" fill="none" opacity="0.55"/>`,
-  "drum-strip": `<path d="M5 23 H12 L16 7 L20 23 H27" stroke="#D16648" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`,
-  "vocal-strip": `<path d="M4 18 C9 18 11 9 16 10 C21 11 23 8 28 17" stroke="#E67A9E" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  "bass-strip": `<path d="M4 16 C10 5 22 27 28 16" stroke="#C7853D" stroke-width="2.25" fill="none" stroke-linecap="round"/>`,
-  isolation: `<path d="M11 9 A7 7 0 0 0 11 23" stroke="#C8C4BC" stroke-width="1.75" fill="none" stroke-linecap="round"/><path d="M21 9 A7 7 0 0 1 21 23" stroke="#C8C4BC" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  voice: `<path d="M4 18 C9 18 11 8 16 9 C22 10 24 7 28 16" stroke="#7EB6FF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
-  impact: `<path d="M5 24 H11 L16 6 L21 24 H27" stroke="#E07A4A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`
+  utility: `<rect x="11" y="12" width="3.2" height="11" rx="1.2" fill="#8FA3B8"/><rect x="17.8" y="7" width="3.2" height="16" rx="1.2" fill="#8FA3B8"/>`,
+  clip: `<path d="M6 23 H12 L14 12 H18 L20 23 H26" stroke="#FF5A52" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>`,
+  equaliser: `<path d="M4 22 C8 22 10 9 16 9 C22 9 24 22 28 22" stroke="#4C8DFF" stroke-width="1.75" fill="none"/>`,
+  gate: `<path d="M5 11 H13 V23 H27" stroke="#3FCF7A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`,
+  "fast-compressor": `<rect x="7" y="7" width="3.2" height="17" rx="1.2" fill="#FF8A3D"/><rect x="14.4" y="16" width="3.2" height="8" rx="1.2" fill="#FF8A3D"/><rect x="21.8" y="10" width="3.2" height="14" rx="1.2" fill="#FF8A3D"/>`,
+  "smooth-compressor": `<rect x="7" y="10" width="3.2" height="14" rx="1.2" fill="#F5C542"/><rect x="14.4" y="13" width="3.2" height="11" rx="1.2" fill="#F5C542"/><rect x="21.8" y="11" width="3.2" height="13" rx="1.2" fill="#F5C542"/>`,
+  "bus-compressor": `<rect x="6" y="12" width="3.2" height="12" rx="1.2" fill="#C9A06A"/><rect x="11.6" y="8" width="8.8" height="16" rx="1.4" fill="#C9A06A"/><rect x="22.8" y="12" width="3.2" height="12" rx="1.2" fill="#C9A06A"/>`,
+  colour: `<path d="M6 22 C9 9 23 9 26 22" stroke="#FF6FA5" stroke-width="2.25" fill="none" stroke-linecap="round"/>`,
+  transient: `<path d="M5 23 L13 8 L18 23 L27 15" stroke="#D4E157" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`,
+  "de-esser": `<path d="M4 12 H13 C17 12 17 22 23 22 H28" stroke="#A68CFF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  "dynamic-eq": `<path d="M4 11 H11 C14 11 14 22 16 22 C18 22 18 11 21 11 H28" stroke="#2ED3B7" stroke-width="1.75" fill="none"/>`,
+  limiter: `<path d="M7 9 H25 M6 23 C10 23 11 16 16 16 C21 16 22 23 26 23" stroke="#E4E9EE" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  echo: `<path d="M8 8 V24 M16 13 V24 M24 18 V24" stroke="#4FC3F7" stroke-width="1.75" stroke-linecap="round"/>`,
+  modulation: `<path d="M3 16 C7 16 8 8 13 8 C18 8 18 24 23 24 C28 24 29 16 31 16" stroke="#D35FE6" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  doubler: `<path d="M3 12 C7 12 8 7 13 7 C18 7 18 17 23 17 C28 17 29 12 31 12" stroke="#8BE86B" stroke-width="1.75" fill="none"/><path d="M3 20 C7 20 8 15 13 15 C18 15 18 25 23 25 C28 25 29 20 31 20" stroke="#8BE86B" stroke-width="1.75" fill="none" opacity="0.55"/>`,
+  space: `<path d="M6 23 L9 9 C13 14 16 20 20 21 C24 22 26 22 28 23" stroke="#7C7FFF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  resonance: `<circle cx="16" cy="16" r="4" stroke="#FFB088" stroke-width="1.75" fill="none"/><circle cx="16" cy="16" r="9" stroke="#FFB088" stroke-width="1.75" fill="none" opacity="0.55"/>`,
+  "drum-strip": `<path d="M5 23 H12 L16 7 L20 23 H27" stroke="#D8613F" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`,
+  "vocal-strip": `<path d="M4 18 C9 18 11 9 16 10 C21 11 23 8 28 17" stroke="#F5A3D0" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  "bass-strip": `<path d="M4 16 C10 5 22 27 28 16" stroke="#B98444" stroke-width="2.25" fill="none" stroke-linecap="round"/>`,
+  isolation: `<path d="M11 9 A7 7 0 0 0 11 23" stroke="#7AE0E8" stroke-width="1.75" fill="none" stroke-linecap="round"/><path d="M21 9 A7 7 0 0 1 21 23" stroke="#7AE0E8" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  voice: `<path d="M4 18 C9 18 11 8 16 9 C22 10 24 7 28 16" stroke="#9FC4FF" stroke-width="1.75" fill="none" stroke-linecap="round"/>`,
+  impact: `<path d="M5 24 H11 L16 6 L21 24 H27" stroke="#F04A6A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`
 };
 
 function iconSvg(slug) {
@@ -61,7 +61,7 @@ function iconSvg(slug) {
 }
 
 function windowShot(plugin) {
-  return `<img class="window" src="shots/${plugin.slug}.png?v=6" alt="${plugin.name} plugin window" loading="lazy">`;
+  return `<img class="window" src="shots/${plugin.slug}.png?v=7" alt="${plugin.name} plugin window" loading="lazy">`;
 }
 
 function megabytes(bytes) {
