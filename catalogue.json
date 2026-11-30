@@ -26,6 +26,7 @@
     { "id": "23", "slug": "impact", "name": "Impact", "folder": "Impact", "summary": "Crush the attack, slam the level, and add grit.", "built": true },
     { "id": "24", "slug": "console", "name": "Console", "folder": "Console", "summary": "Preamp drive into soft, lopsided saturation, then stepped high-pass, low shelf, mid peak, and high shelf.", "built": true },
     { "id": "25", "slug": "character-compressor", "name": "Character Compressor", "folder": "Character Compressor", "summary": "Wide ratios from 1:1 warm to brick, even or odd harmonics, and detector modes.", "built": true },
+    { "id": "26", "slug": "align", "name": "Align", "folder": "Align", "summary": "Lines a mic up with a reference mic on the sidechain: measures the delay and polarity, then moves it earlier or later. Fixed 20 ms latency.", "built": true },
     { "id": "27", "slug": "multiband", "name": "Multiband", "folder": "Multiband", "summary": "Up to four zero-latency bands, each compressing or expanding with its own threshold, ratio, timing, range, gain, and solo.", "built": true },
     { "id": "28", "slug": "replace", "name": "Replace", "folder": "Replace", "summary": "Swaps every drum hit for your sample, with each sample peak landing on the original peak, matched in polarity and level.", "built": true }
   ]
