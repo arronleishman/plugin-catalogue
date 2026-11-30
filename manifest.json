@@ -2,16 +2,16 @@
     "built":  "2026-11-30",
     "files":  {
                   "all-installers.zip":  {
-                                             "bytes":  712164867
+                                             "bytes":  712162764
                                          },
                   "all-macos-apps.zip":  {
-                                             "bytes":  67926011
+                                             "bytes":  211236403
                                          },
                   "all-macos-au.zip":  {
-                                           "bytes":  65364054
+                                           "bytes":  203410770
                                        },
                   "all-macos-vst3.zip":  {
-                                             "bytes":  67161597
+                                             "bytes":  208924983
                                          },
                   "all-windows-apps.zip":  {
                                                "bytes":  63186185
@@ -389,7 +389,7 @@
                                                  "bytes":  25427405
                                              },
                   "align-installers.zip":  {
-                                               "bytes":  25541038
+                                               "bytes":  25547313
                                            }
               }
 }
