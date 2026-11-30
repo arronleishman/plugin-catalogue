@@ -213,9 +213,9 @@ article {
 
 .preview {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 640 / 449;
   border-bottom: 1px solid var(--line);
-  background: #11151c;
+  background: #0b1b20;
   overflow: hidden;
 }
 
@@ -223,21 +223,8 @@ article {
   display: block;
   width: 100%;
   height: 100%;
-}
-
-.thumb-icon {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  width: 28px;
-  height: 28px;
-  display: block;
-}
-
-.thumb-icon svg {
-  display: block;
-  width: 28px;
-  height: 28px;
+  object-fit: cover;
+  object-position: top;
 }
 
 .card-body {

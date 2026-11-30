@@ -56,56 +56,12 @@ const icons = {
   impact: `<path d="M5 24 H11 L16 6 L21 24 H27" stroke="#E07A4A" stroke-width="1.75" fill="none" stroke-linejoin="round"/>`
 };
 
-const pictures = {
-  utility: `<rect x="250" y="118" width="10" height="70" rx="3" fill="#D7D4CC"/><rect x="300" y="96" width="10" height="92" rx="3" fill="#D7D4CC"/>`,
-  clip: `<path d="M80 160 H180 L220 110 H360 L400 160 H560" stroke="#E08A55" stroke-width="3" fill="none" stroke-linejoin="round"/>`,
-  equaliser: `<path d="M80 170 C160 170 200 100 320 100 C440 100 480 170 560 170" stroke="#7EB0E8" stroke-width="3" fill="none"/>`,
-  gate: `<path d="M90 120 H250 V180 H550" stroke="#5CB87A" stroke-width="3" fill="none"/>`,
-  "fast-compressor": `<rect x="150" y="110" width="16" height="80" rx="3" fill="#E07A4A"/><rect x="300" y="150" width="16" height="40" rx="3" fill="#E07A4A"/><rect x="450" y="124" width="16" height="66" rx="3" fill="#E07A4A"/>`,
-  "smooth-compressor": `<rect x="150" y="124" width="16" height="66" rx="3" fill="#E0B15A"/><rect x="300" y="138" width="16" height="52" rx="3" fill="#E0B15A"/><rect x="450" y="130" width="16" height="60" rx="3" fill="#E0B15A"/>`,
-  "bus-compressor": `<rect x="150" y="132" width="16" height="58" rx="3" fill="#D4A056"/><rect x="286" y="112" width="44" height="78" rx="4" fill="#D4A056"/><rect x="450" y="132" width="16" height="58" rx="3" fill="#D4A056"/>`,
-  colour: `<path d="M120 175 C180 100 460 100 520 175" stroke="#E08A3A" stroke-width="4" fill="none" stroke-linecap="round"/>`,
-  transient: `<path d="M100 175 L220 95 L300 175 L500 130" stroke="#E2C15A" stroke-width="3" fill="none" stroke-linejoin="round"/>`,
-  "de-esser": `<path d="M80 130 H250 C320 130 330 180 430 180 H560" stroke="#B49CFF" stroke-width="3" fill="none"/>`,
-  "dynamic-eq": `<path d="M80 120 H220 C270 120 280 185 320 185 C360 185 370 120 420 120 H560" stroke="#3ECFB2" stroke-width="3" fill="none"/>`,
-  limiter: `<path d="M90 105 H550" stroke="#E8E4DC" stroke-width="2"/><path d="M100 175 C180 175 220 125 320 125 C420 125 460 175 540 175" stroke="#E8E4DC" stroke-width="3" fill="none"/>`,
-  echo: `<path d="M160 100 V190 M280 130 V190 M400 155 V190" stroke="#7EB0E8" stroke-width="4" stroke-linecap="round"/>`,
-  modulation: `<path d="M80 150 C140 150 160 100 230 100 C300 100 310 190 390 190 C470 190 490 150 560 150" stroke="#E67AD4" stroke-width="3" fill="none"/>`,
-  doubler: `<path d="M80 135 C140 135 160 100 240 100 C320 100 330 165 410 165 C490 165 510 135 560 135" stroke="#5DCFE0" stroke-width="3" fill="none"/><path d="M80 170 C140 170 160 135 240 135 C320 135 330 200 410 200 C490 200 510 170 560 170" stroke="#5DCFE0" stroke-width="3" fill="none" opacity="0.55"/>`,
-  space: `<path d="M90 175 L140 100 C200 130 250 165 320 170 C420 178 500 175 560 180" stroke="#8B93FF" stroke-width="3" fill="none"/>`,
-  resonance: `<circle cx="320" cy="150" r="22" stroke="#C8C4BC" stroke-width="2" fill="none"/><circle cx="320" cy="150" r="48" stroke="#C8C4BC" stroke-width="2" fill="none" opacity="0.55"/>`,
-  "drum-strip": `<path d="M120 180 H250 L320 90 L390 180 H520" stroke="#D16648" stroke-width="3" fill="none" stroke-linejoin="round"/>`,
-  "vocal-strip": `<path d="M90 155 C160 155 190 100 280 105 C380 112 420 95 550 150" stroke="#E67A9E" stroke-width="3" fill="none"/>`,
-  "bass-strip": `<path d="M90 150 C180 80 420 210 550 140" stroke="#C7853D" stroke-width="4" fill="none" stroke-linecap="round"/>`,
-  isolation: `<path d="M250 110 A50 50 0 0 0 250 190" stroke="#C8C4BC" stroke-width="3" fill="none"/><path d="M390 110 A50 50 0 0 1 390 190" stroke="#C8C4BC" stroke-width="3" fill="none"/>`,
-  voice: `<path d="M90 155 C170 155 200 95 300 102 C410 110 450 90 560 150" stroke="#7EB6FF" stroke-width="3" fill="none"/>`,
-  impact: `<path d="M110 185 H240 L320 85 L400 185 H530" stroke="#E07A4A" stroke-width="3" fill="none" stroke-linejoin="round"/>`
-};
-
 function iconSvg(slug) {
   return `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${icons[slug] || ""}</svg>`;
 }
 
-function windowSvg(slug) {
-  const picture = pictures[slug] || "";
-  return `<svg class="window" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect width="640" height="400" fill="#11151C"/>
-    <rect width="640" height="64" fill="#181A1C"/>
-    <path d="M24 64 H616" stroke="#4E5255" stroke-opacity="0.35"/>
-    <rect x="24" y="84" width="592" height="156" rx="10" fill="#0E1014"/>
-    ${picture}
-    <g fill="none" stroke="#2F78FF" stroke-width="3" stroke-linecap="round">
-      <circle cx="180" cy="300" r="28" stroke="#1A2127"/>
-      <path d="M160 312 A28 28 0 1 1 198 286"/>
-      <circle cx="320" cy="300" r="28" stroke="#1A2127"/>
-      <path d="M300 312 A28 28 0 1 1 338 286"/>
-      <circle cx="460" cy="300" r="28" stroke="#1A2127"/>
-      <path d="M440 312 A28 28 0 1 1 470 292"/>
-    </g>
-    <circle cx="192" cy="292" r="3.5" fill="#2F78FF"/>
-    <circle cx="332" cy="292" r="3.5" fill="#2F78FF"/>
-    <circle cx="468" cy="296" r="3.5" fill="#2F78FF"/>
-  </svg>`;
+function windowShot(plugin) {
+  return `<img class="window" src="shots/${plugin.slug}.png?v=6" alt="${plugin.name} plugin window" loading="lazy">`;
 }
 
 function megabytes(bytes) {
@@ -155,7 +111,7 @@ function renderList() {
     }
     return `<article id="${plugin.slug}">
       <div class="card-kicker"><span>${plugin.id}</span><span>${kinds[plugin.slug] || "Plugin"}</span></div>
-      <div class="preview">${windowSvg(plugin.slug)}<span class="thumb-icon">${iconSvg(plugin.slug)}</span></div>
+      <div class="preview">${windowShot(plugin)}</div>
       <div class="card-body">
         <h3>${plugin.name}</h3>
         <p class="summary">${plugin.summary}</p>
