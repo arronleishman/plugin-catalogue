@@ -28,6 +28,6 @@
     { "id": "25", "slug": "character-compressor", "name": "Character Compressor", "folder": "Character Compressor", "summary": "Wide ratios from 1:1 warm to brick, even or odd harmonics, and detector modes.", "built": true },
     { "id": "26", "slug": "align", "name": "Align", "folder": "Align", "summary": "Multi-track time, polarity, and spectral phase alignment for Logic Pro (AU) and VST3. Insert Align on each track, hit Align to auto-group by shared bleed, pick any track as Reference, fine-nudge, compare A/B/C/D slots, and inspect superimposed waveforms, correlation, and phase match. Fixed 100 ms lookahead; single-track Sidechain also supported.", "built": true },
     { "id": "27", "slug": "multiband", "name": "Multiband", "folder": "Multiband", "summary": "Up to four zero-latency bands, each compressing or expanding with its own threshold, ratio, timing, range, gain, and solo.", "built": true },
-    { "id": "28", "slug": "replace", "name": "Replace", "folder": "Replace", "summary": "Swaps every drum hit for your sample, with each sample peak landing on the original peak, matched in polarity and level.", "built": true }
+    { "id": "28", "slug": "replace", "name": "Replace", "folder": "Replace", "summary": "Swaps every drum hit for your sample, with each sample peak landing on the original peak, matched in polarity and level. A scrolling graph shows what the detector hears, so you set the threshold against the waveform. Source (All, Kick, Snare, Tom) steers detection.", "built": true }
   ]
 }
