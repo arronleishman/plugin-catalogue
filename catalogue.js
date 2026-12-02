@@ -27,7 +27,12 @@ const kinds = {
   "bass-strip": "Bass",
   isolation: "Experimental",
   voice: "Vocal",
-  impact: "Drums"
+  impact: "Drums",
+  console: "Console",
+  "character-compressor": "Dynamics",
+  align: "Phase",
+  multiband: "Dynamics",
+  replace: "Drums"
 };
 
 const icons = {
@@ -66,7 +71,7 @@ function iconSvg(slug) {
 }
 
 function windowShot(plugin) {
-  return `<img class="window" src="shots/${plugin.slug}.png?v=7" alt="${plugin.name} plugin window" loading="lazy">`;
+  return `<img class="window" src="shots/${plugin.slug}.png?v=8" alt="${plugin.name} plugin window" loading="lazy">`;
 }
 
 function megabytes(bytes) {
