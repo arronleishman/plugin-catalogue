@@ -71,7 +71,7 @@ function iconSvg(slug) {
 }
 
 function windowShot(plugin) {
-  return `<img class="window" src="shots/${plugin.slug}.png?v=10" alt="${plugin.name} plugin window" loading="lazy">`;
+  return `<img class="window" src="shots/${plugin.slug}.png?v=11" alt="${plugin.name} plugin window" loading="lazy">`;
 }
 
 function megabytes(bytes) {

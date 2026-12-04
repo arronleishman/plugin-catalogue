@@ -1,8 +1,8 @@
 {
-    "built":  "2026-12-02",
+    "built":  "2026-12-03",
     "files":  {
                   "all-installers.zip":  {
-                                             "bytes":  737950185
+                                             "bytes":  738179451
                                          },
                   "all-macos-apps.zip":  {
                                              "bytes":  67926011
@@ -386,7 +386,7 @@
                                                    "bytes":  26386807
                                                },
                   "replace-installers.zip":  {
-                                                 "bytes":  26369472
+                                                 "bytes":  26543360
                                              },
                   "align-installers.zip":  {
                                                "bytes":  26532601
